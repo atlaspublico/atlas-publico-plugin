@@ -1,0 +1,12 @@
+{
+  "name": "atlas-publico",
+  "version": "2.9.6",
+  "description": "Pesquisa em fontes oficiais brasileiras: normas, legislação, projetos de lei por tema, órgãos públicos, Diários Oficiais estaduais, empresas (por CNPJ ou pelo nome) e seus contratos públicos, concursos públicos, documentos de companhias e fundos na CVM; com a conta conectada, conforme os acessos dela, histórico, contratos, atos dos Diários estaduais e licitações PNCP (inclusive pelos itens) com leitura de texto já armazenado no Atlas.",
+  "author": {
+    "name": "Atlas Público",
+    "url": "https://atlaspublico.com.br"
+  },
+  "homepage": "https://atlaspublico.com.br",
+  "license": "UNLICENSED",
+  "privacyPolicyUrl": "https://atlaspublico.com.br/privacidade"
+}

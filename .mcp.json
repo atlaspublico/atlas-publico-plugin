@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "atlas-publico": {
+      "type": "http",
+      "url": "https://conectar.atlaspublico.com.br/mcp"
+    }
+  }
+}
